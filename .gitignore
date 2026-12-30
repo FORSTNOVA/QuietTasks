@@ -1,0 +1,16 @@
+out/
+evidence/
+/TESTING.md
+*.log
+*.p12
+*.password
+*.keystore
+*.jks
+*.key
+*.pem
+*.apk
+*.jar
+*.dex
+*.zip
+*.class
+__pycache__/

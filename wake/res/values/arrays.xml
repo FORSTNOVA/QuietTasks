@@ -1,0 +1,5 @@
+<resources>
+    <string-array name="wake_scope">
+        <item>android</item>
+    </string-array>
+</resources>

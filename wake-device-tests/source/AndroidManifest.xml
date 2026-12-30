@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="dev.forstnova.qwsource">
+    <uses-sdk android:minSdkVersion="33" android:targetSdkVersion="36"/>
+    <uses-permission android:name="dev.forstnova.qwtarget.SAMPLE"/>
+    <queries><package android:name="dev.forstnova.qwtarget"/></queries>
+    <application android:label="QuietWake 来源测试" android:allowBackup="false" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity android:name=".Probe$Start" android:permission="android.permission.DUMP" android:exported="true"/>
+        <receiver android:name=".Probe$Drive" android:permission="android.permission.DUMP" android:exported="true"/>
+    </application>
+</manifest>

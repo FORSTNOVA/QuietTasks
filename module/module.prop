@@ -1,0 +1,6 @@
+id=quiet_tasks
+name=静驻 · QuietTasks
+version=0.5.2-local
+versionCode=11
+author=FORSTNOVA
+description=一加 13T · 保活期间识别后台跨应用冷启动，配合静驻 LSPosed 插件 0.5.1。启用拦截后开机恢复，审计或关闭可取消。保留消息保护、游戏挂机、媒体放行、微信小程序整理和小黑盒息屏蜂窝管理。

@@ -1,0 +1,23 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="dev.forstnova.qwtarget">
+    <uses-sdk android:minSdkVersion="33" android:targetSdkVersion="36"/>
+    <permission android:name="dev.forstnova.qwtarget.SAMPLE" android:protectionLevel="signature"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <application android:label="QuietWake 目标测试" android:allowBackup="false" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity android:name=".Probe$Page" android:exported="true" android:permission="dev.forstnova.qwtarget.SAMPLE">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="quietwaketest"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/plain"/>
+            </intent-filter>
+        </activity>
+        <service android:name=".Probe$Worker" android:exported="true" android:permission="dev.forstnova.qwtarget.SAMPLE"/>
+        <receiver android:name=".Probe$Delivery" android:exported="true" android:permission="dev.forstnova.qwtarget.SAMPLE"/>
+        <provider android:name=".Probe$Store" android:authorities="dev.forstnova.qwtarget.store" android:exported="true" android:permission="dev.forstnova.qwtarget.SAMPLE"/>
+    </application>
+</manifest>
